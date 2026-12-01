@@ -1,30 +1,37 @@
-# Warehouse Control Tower — Web Showcase
+# Warehouse Control Tower — Showcase
 
-Interactive portfolio showcase for the **[Warehouse Control Tower](https://github.com/Milos191405/Warehouse-Control-Tower)** end-to-end data engineering and BI analytics project (**Python Simulation → PostgreSQL Medallion ETL → 8-Page Power BI Control Tower**).
+Executive web presentation for the [**Warehouse Control Tower**](https://github.com/Milos191405/Warehouse-Control-Tower) end-to-end analytics project (_Python Simulation → PostgreSQL Medallion ETL → 8-Page Power BI Control Tower_).
 
 ## Overview
 
-This web application presents the full analytics platform in an interactive executive dark-mode interface, allowing visitors to explore the report without needing Power BI Desktop installed:
+Built with **Next.js 15, TypeScript, and Tailwind CSS** in the same dark Control Tower visual language (`#0B0F17` / `#141B26` / `#10B981`) as the Power BI report, providing direct browser access to the full analytical story without requiring PostgreSQL or Power BI Desktop.
 
-- **Interactive 8-Page Tour** — Navigate all 8 interconnected Power BI pages (`01 Executive Overview` through `08 Delay Analysis`) with KPI summaries, business questions, and full-screen zoom.
-- **Medallion Architecture Breakdown** — End-to-end overview of the Python synthetic simulation, Bronze/Silver/Gold PostgreSQL pipeline, and Star Schema semantic model (75+ DAX measures).
-- **Key Operational Findings** — Highlighted insights covering SLA performance, What-If simulation, floor picking compliance, 2D fire safety digital twin, and root-cause delay analysis.
+## Key Metrics Presented
+
+- **110,000** modeled B2B orders (`2024–2026`) across 3 halls, 12 zones, and 37,500 SKUs
+- **261,053** warehouse picking tasks (`100%` barcode scan compliance, `0` capacity violations)
+- **93.3%** On-Time Delivery vs. `94.0%` SLA target (`7,391` late orders; **Transportation +22.7 h** identified as primary bottleneck)
+- **86** fire safety devices mapped onto an interactive 2D facility floor plan
+
+## 8-Page Control Tower Coverage
+
+| Page                        | Focus                                                                                      |
+| :-------------------------- | :----------------------------------------------------------------------------------------- |
+| **01 Executive Overview**   | Operational health, OTD vs. `94%` SLA target, carrier late volume, priority matrix         |
+| **02 Demand & Seasonality** | Multi-year monthly trends (`2024–2026`), peak/lowest months, weekday & seasonal mix        |
+| **03 Fulfillment & SLA**    | Carrier OTD breakdown, 16 packing stations workload, live **What-If Efficiency Simulator** |
+| **04 Warehouse Floor**      | Shift picking profile (`06:00–22:00`), `10:00` peak hour, equipment & Zones `01–12` load   |
+| **05 Inventory & Products** | Opening stock distribution, Stock-to-Demand coverage, top SKU replenishment & fill rate    |
+| **06 Order Detail**         | Single-order 5-step milestone tracker, 4-stage time breakdown, line items & picking trace  |
+| **07 Fire Safety**          | 2D facility floor plan digital twin, compliance status distribution & overdue alerts       |
+| **08 Delay Analysis**       | ON-TIME vs. LATE stage duration, delay contribution cards & drill-through investigation    |
 
 ## Tech Stack
 
-- **Framework:** Next.js 15 (App Router) & React 19
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS & Lucide Icons
+- **Data & BI:** Python, PostgreSQL (`Bronze -> Silver -> Gold`), Power BI (`PBIP / PBIR / TMDL`, `75+` DAX measures)
+- **Web Showcase:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Lucide Icons
 
-## Run Locally
+## Links
 
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Author
-
-Created by **[Milos Mirkovic](https://milosmirkovic.dev)** · [Main Project Repository](https://github.com/Milos191405/Warehouse-Control-Tower)
+- **Author:** [Miloš Mirković](https://milosmirkovic.dev)
+- **Main Repository:** [github.com/Milos191405/Warehouse-Control-Tower](https://github.com/Milos191405/Warehouse-Control-Tower)
