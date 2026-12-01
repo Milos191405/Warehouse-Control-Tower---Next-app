@@ -33,5 +33,6 @@ Built with **Next.js 15, TypeScript, and Tailwind CSS** in the same dark Control
 
 ## Links
 
-- **Author:** [Miloš Mirković](https://milosmirkovic.dev)
+- **Live Showcase:** [warehouse-control-tower-showcase.vercel.app](https://warehouse-control-tower-showcase.vercel.app/)
 - **Main Repository:** [github.com/Milos191405/Warehouse-Control-Tower](https://github.com/Milos191405/Warehouse-Control-Tower)
+- **Author:** [Miloš Mirković](https://milosmirkovic.dev)
