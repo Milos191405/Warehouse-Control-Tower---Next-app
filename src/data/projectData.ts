@@ -35,23 +35,23 @@ export const PIPELINE_STAGES = [
     tech: "PostgreSQL · Bronze → Silver → Gold",
     summary:
       "Automated SQL pipeline ingests raw CSVs into Bronze, deduplicates and cleanses DQ issues in Silver, and builds an indexed Star Schema in Gold.",
-    metrics: ["4 Dim tables", "5 Fact tables", "100% reproducible SQL", "UTF-8 automated runner"],
+    metrics: ["4 Dim tables", "8 Fact tables", "100% reproducible SQL", "UTF-8 automated runner"],
   },
   {
     step: "03",
     name: "Semantic Model (PBIP)",
-    tech: "Power BI · TMDL · 75+ DAX Measures",
+    tech: "Power BI · TMDL · 90+ DAX Measures",
     summary:
-      "Version-controlled Star Schema with active/inactive calendar relationships, What-If parameter tables, TREATAS traceability, and dynamic titles.",
-    metrics: ["9 Gold tables", "75+ DAX measures", "What-If parameters", "Drill-through ready"],
+      "Version-controlled Star Schema with active/inactive calendar relationships, What-If parameter tables, TREATAS traceability, slotting optimization, and dynamic titles.",
+    metrics: ["12 Gold tables", "90+ DAX measures", "What-If parameters", "Drill-through ready"],
   },
   {
     step: "04",
-    name: "8-Page Control Tower",
+    name: "9-Page Control Tower",
     tech: "PBIR · Executive Dark UI",
     summary:
-      "Unified executive dark interface spanning KPI overview, seasonality, carrier SLA simulation, floor picking, inventory coverage, order tracing, fire safety, and root cause delay analysis.",
-    metrics: ["8 linked pages", "2D Floor Plan map", "Live What-If simulator", "Order-level drill-through"],
+      "Unified executive dark interface spanning KPI overview, seasonality, carrier SLA simulation, floor picking, inventory coverage, order tracing, fire safety, root-cause delay analysis, and prescriptive slotting optimization.",
+    metrics: ["9 linked pages", "2D Floor Plan map", "Slotting Optimization", "Power Apps roadmap"],
   },
 ];
 
@@ -224,6 +224,27 @@ export const DASHBOARD_PAGES: DashboardPage[] = [
       "Native Power BI Drill-Through from any Order ID directly to 06 Order Detail",
     ],
   },
+  {
+    code: "09",
+    title: "Slotting & Optimization",
+    subtitle: "ABC Pick Velocity, Golden Zone Alignment & Re-Slotting Plan",
+    image: "/screenshots/09.png",
+    question: "Which fast-moving products sit in suboptimal locations, and how can re-slotting cut cross-hall travel?",
+    insight:
+      "27.81% of all picks (72,610) occur outside the order's packing hall — led by Hall 2 / Zone 8 feeding Hall 1 packing stations. 2,719 fast-moving A-class slots are misplaced (Cross-Hall or High Rack), while 1,580 slow/dead slots occupy H1 & H3 Golden Zones ready to be reclaimed.",
+    kpis: [
+      { label: "A-Class SKUs (80% Picks)", value: "7,947", tone: "cyan" },
+      { label: "Misplaced Fast-Movers", value: "2,719", tone: "coral" },
+      { label: "Slow/Dead in Prime Slots", value: "1,580", tone: "amber" },
+      { label: "Cross-Hall Pick Share", value: "27.81%", tone: "cyan" },
+    ],
+    highlights: [
+      "ABC Pick Velocity Pareto separating A (first 80% picks), B (15%), C (5%), and Dead Stock",
+      "Fast-Mover Slotting Matrix (Slot Tier x ABC Class) distinguishing H1/H3 Golden Zones vs Hall 2",
+      "Priority Re-Slotting Action List ranking exact ABB SKUs & target packing zones for relocation",
+      "Cross-Hall Pick Flows table + Future Production Extension roadmap (Power Apps & Power Automate)",
+    ],
+  },
 ];
 
 export const KEY_FINDINGS = [
@@ -244,31 +265,32 @@ export const KEY_FINDINGS = [
       "Decision-makers can simulate express batch-picking gains and carrier transit reductions simultaneously to quantify recovered on-time orders, new OTD %, and estimated packing hours saved.",
   },
   {
-    tag: "Floor Excellence",
-    title: "100% Scan Compliance & Zero Capacity Violations",
-    metric: "261,053 Picks",
+    tag: "Slotting & Layout Optimization",
+    title: "27.81% Cross-Hall Picks & 1,580 Prime Slots Ready to Reclaim",
+    metric: "2,719 Slots",
     tone: "cyan" as const,
     description:
-      "Full location + container barcode verification across all 12 zones and 3 halls with 10:00 peak shift visibility and balanced equipment workload across vertical lifts, picking carts, and forklifts.",
+      "Hall 2 has no packing stations yet holds 1,704 A-class slots feeding Hall 1 packing. Relocating 1,580 slow/dead items out of H1 & H3 Golden Zones unlocks prime floor space for the highest-velocity misplaced SKUs.",
   },
   {
-    tag: "Digital Twin & Governance",
-    title: "Spatial Fire Safety Twin + Controlled Write-Back Path",
+    tag: "Digital Twin & Live Operations Vision",
+    title: "Spatial Fire Safety Twin + Power Apps Write-Back Extension",
     metric: "86 Devices",
     tone: "amber" as const,
     description:
-      "Every sprinkler, extinguisher, and alarm is mapped to exact (X, Y) facility coordinates. In production, status updates pair Power BI with a controlled Power Apps / Fabric write-back workflow and audit log.",
+      "Every sprinkler, extinguisher, and alarm is mapped to exact (X, Y) coordinates. As a future production extension, Power BI pairs with embedded Power Apps write-back (live shipment status & one-click re-slotting approval) and Power Automate SLA alerts.",
   },
 ];
 
 export const TECH_STACK = [
   "Python 3.13",
   "Pandas & NumPy",
-  "PostgreSQL 16",
+  "PostgreSQL 17",
   "SQL Medallion (Bronze / Silver / Gold)",
   "Star Schema Modeling",
   "Power BI Desktop (PBIP / PBIR / TMDL)",
-  "75+ Custom DAX Measures",
-  "What-If Parameters & Drill-Through",
+  "90+ Custom DAX Measures",
+  "What-If, Drill-Through & ABC Slotting",
+  "Power Apps / Power Automate (Roadmap)",
   "Next.js 15 & Tailwind CSS",
 ];

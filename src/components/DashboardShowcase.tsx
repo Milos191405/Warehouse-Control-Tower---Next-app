@@ -48,13 +48,13 @@ export default function DashboardShowcase() {
       <div className="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <div>
           <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-emerald-400">
-            Interactive 8-Page Tour
+            Interactive 9-Page Tour
           </span>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-white md:text-4xl">
             Explore the Power BI Control Tower
           </h2>
           <p className="mt-2 max-w-2xl text-slate-400">
-            Navigate all eight interconnected pages just like inside Power BI Desktop. Click any screenshot to inspect it full-screen.
+            Navigate all nine interconnected pages just like inside Power BI Desktop. Click any screenshot to inspect it full-screen.
           </p>
         </div>
         <div className="flex items-center gap-2">
@@ -66,7 +66,7 @@ export default function DashboardShowcase() {
             <ChevronLeft className="h-5 w-5" />
           </button>
           <span className="min-w-[74px] text-center text-sm font-medium text-slate-300">
-            {page.code} / 08
+            {page.code} / 09
           </span>
           <button
             onClick={handleNext}

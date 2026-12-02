@@ -1,6 +1,6 @@
 # Warehouse Control Tower — Showcase
 
-Executive web presentation for the [**Warehouse Control Tower**](https://github.com/Milos191405/Warehouse-Control-Tower) end-to-end analytics project (_Python Simulation → PostgreSQL Medallion ETL → 8-Page Power BI Control Tower_).
+Executive web presentation for the [**Warehouse Control Tower**](https://github.com/Milos191405/Warehouse-Control-Tower) end-to-end analytics project (_Python Simulation → PostgreSQL Medallion ETL → 9-Page Power BI Control Tower_).
 
 ## Overview
 
@@ -12,8 +12,9 @@ Built with **Next.js 15, TypeScript, and Tailwind CSS** in the same dark Control
 - **261,053** warehouse picking tasks (`100%` barcode scan compliance, `0` capacity violations)
 - **93.3%** On-Time Delivery vs. `94.0%` SLA target (`7,391` late orders; **Transportation +22.7 h** identified as primary bottleneck)
 - **86** fire safety devices mapped onto an interactive 2D facility floor plan
+- **27.81%** Cross-Hall Pick Share (`72,610` picks) with `2,719` misplaced fast-mover slots and `1,580` prime Golden Zone slots ready to reclaim
 
-## 8-Page Control Tower Coverage
+## 9-Page Control Tower Coverage
 
 | Page                        | Focus                                                                                      |
 | :-------------------------- | :----------------------------------------------------------------------------------------- |
@@ -25,10 +26,11 @@ Built with **Next.js 15, TypeScript, and Tailwind CSS** in the same dark Control
 | **06 Order Detail**         | Single-order 5-step milestone tracker, 4-stage time breakdown, line items & picking trace  |
 | **07 Fire Safety**          | 2D facility floor plan digital twin, compliance status distribution & overdue alerts       |
 | **08 Delay Analysis**       | ON-TIME vs. LATE stage duration, delay contribution cards & drill-through investigation    |
+| **09 Slotting**             | ABC pick velocity Pareto, H1/H3 Golden Zone matrix, priority re-slotting list & cross-hall flows |
 
 ## Tech Stack
 
-- **Data & BI:** Python, PostgreSQL (`Bronze -> Silver -> Gold`), Power BI (`PBIP / PBIR / TMDL`, `75+` DAX measures)
+- **Data & BI:** Python, PostgreSQL (`Bronze -> Silver -> Gold`), Power BI (`PBIP / PBIR / TMDL`, `90+` DAX measures)
 - **Web Showcase:** Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, Lucide Icons
 
 ## Links

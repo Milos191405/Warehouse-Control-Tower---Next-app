@@ -55,7 +55,7 @@ export default function HomePage() {
 
           <nav className="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
             <a href="#showcase" className="transition hover:text-emerald-400">
-              8-Page Dashboard
+              9-Page Dashboard
             </a>
             <a href="#architecture" className="transition hover:text-emerald-400">
               Architecture
@@ -83,7 +83,7 @@ export default function HomePage() {
         <div className="max-w-3xl">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-300">
             <span className="h-2 w-2 rounded-full bg-emerald-400" />
-            Python Simulation → PostgreSQL Medallion ETL → 8-Page Power BI Control Tower
+            Python Simulation → PostgreSQL Medallion ETL → 9-Page Power BI Control Tower
           </div>
 
           <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl">
@@ -96,8 +96,8 @@ export default function HomePage() {
           <p className="mt-5 text-base leading-relaxed text-slate-300 md:text-lg">
             A production-style end-to-end analytics platform modeling 3 years of B2B warehouse
             fulfillment across 3 halls, 12 zones, and 37,500 SKUs — uniting SLA monitoring,
-            What-If simulation, order traceability, a 2D fire safety digital twin, and root-cause
-            delay investigation.
+            What-If simulation, order traceability, a 2D fire safety digital twin, root-cause
+            delay investigation, and prescriptive ABC slotting optimization.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -106,7 +106,7 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-emerald-900/30 transition hover:bg-emerald-500"
             >
               <BarChart3 className="h-4 w-4" />
-              Interactive 8-Page Tour
+              Interactive 9-Page Tour
             </a>
             <a
               href="#architecture"
@@ -165,7 +165,7 @@ export default function HomePage() {
             </h2>
             <p className="mt-2 text-slate-400">
               Built for full reproducibility — from raw synthetic operations with injected DQ
-              anomalies to a clean Star Schema powering 75+ DAX measures.
+              anomalies to a clean Star Schema powering 90+ DAX measures.
             </p>
           </div>
 
