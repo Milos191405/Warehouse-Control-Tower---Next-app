@@ -289,7 +289,7 @@ export default function DashboardShowcase() {
             />
             <div className="rounded-full border border-ct-border bg-[#0E131B]/90 px-4 py-1.5 text-xs font-semibold text-slate-200">
               <span className="text-emerald-400">{page.code}</span> · {page.title}{" "}
-              <span className="text-slate-400">({activeIdx + 1} / 8)</span>
+              <span className="text-slate-400">({activeIdx + 1} / {DASHBOARD_PAGES.length})</span>
             </div>
           </div>
         </div>
