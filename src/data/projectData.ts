@@ -40,18 +40,18 @@ export const PIPELINE_STAGES = [
   {
     step: "03",
     name: "Semantic Model (PBIP)",
-    tech: "Power BI · TMDL · 90+ DAX Measures",
+    tech: "Power BI · TMDL · 115+ DAX Measures",
     summary:
-      "Version-controlled Star Schema with active/inactive calendar relationships, What-If parameter tables, TREATAS traceability, slotting optimization, and dynamic titles.",
-    metrics: ["12 Gold tables", "90+ DAX measures", "What-If parameters", "Drill-through ready"],
+      "Version-controlled Star Schema with active/inactive calendar relationships, 7 What-If parameter tables, TREATAS traceability, slotting optimization, and live ROI modeling.",
+    metrics: ["12 Gold tables", "115+ DAX measures", "7 What-If tables", "Drill-through ready"],
   },
   {
     step: "04",
-    name: "9-Page Control Tower",
+    name: "10-Page Control Tower",
     tech: "PBIR · Executive Dark UI",
     summary:
-      "Unified executive dark interface spanning KPI overview, seasonality, carrier SLA simulation, floor picking, inventory coverage, order tracing, fire safety, root-cause delay analysis, and prescriptive slotting optimization.",
-    metrics: ["9 linked pages", "2D Floor Plan map", "Slotting Optimization", "Power Apps roadmap"],
+      "Unified executive dark interface spanning KPI overview, seasonality, carrier SLA simulation, floor picking, inventory coverage, order tracing, fire safety, delay root-cause, ABC slotting, and assumption-driven ROI.",
+    metrics: ["10 linked pages", "2D Floor Plan map", "Slotting & ROI", "Power Apps roadmap"],
   },
 ];
 
@@ -245,6 +245,27 @@ export const DASHBOARD_PAGES: DashboardPage[] = [
       "Cross-Hall Pick Flows table + Future Production Extension roadmap (Power Apps & Power Automate)",
     ],
   },
+  {
+    code: "10",
+    title: "Impact & ROI",
+    subtitle: "Assumption-Driven Warehouse Efficiency & Savings Simulator",
+    image: "/screenshots/10.png",
+    question: "What operational hours, FTE capacity, and annual savings can passive re-slotting and BOX_200 micro-cartons deliver?",
+    insight:
+      "At realistic 200K annual order scale (50% passive re-slotting, 45s/pick, €35/h, €0.35/micro-box), the two initiatives unlock ~816.6 hours/year (102 shifts / 0.46 FTE) and ~€46,297/year (€138,891 over 3 years) with ~€0 CapEx — with every assumption live-adjustable.",
+    kpis: [
+      { label: "Est. Annual Savings", value: "€46,297", tone: "emerald" },
+      { label: "Annual Hours Saved", value: "816.6 h", tone: "cyan" },
+      { label: "Capacity Freed", value: "0.46 FTE", tone: "cyan" },
+      { label: "Implementation CapEx", value: "~€0", tone: "emerald" },
+    ],
+    highlights: [
+      "Site Annual Volume scale switcher (37K Model | 100K | 200K | 300K / yr) for full transparency",
+      "4 live What-If assumption slicers (Coverage %, Time Saved/Pick, Labor Rate €/h, BOX_200 Saving €)",
+      "Annual Savings Breakdown bar chart comparing ABC Re-Slotting vs BOX_200 Material & Packing Labor",
+      "Executive Initiative Roadmap table detailing verified data basis, hours, annual/3-year € impact & rollout",
+    ],
+  },
 ];
 
 export const KEY_FINDINGS = [
@@ -289,7 +310,7 @@ export const TECH_STACK = [
   "SQL Medallion (Bronze / Silver / Gold)",
   "Star Schema Modeling",
   "Power BI Desktop (PBIP / PBIR / TMDL)",
-  "90+ Custom DAX Measures",
+  "115+ Custom DAX Measures",
   "What-If, Drill-Through & ABC Slotting",
   "Power Apps / Power Automate (Roadmap)",
   "Next.js 15 & Tailwind CSS",
